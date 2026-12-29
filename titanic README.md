@@ -35,4 +35,4 @@ Titanic passenger dataset obtained using Seaborn.
 The application predicts whether a passenger is likely to survive or not.
 
 ## Author
-B.Tech Information Technology Student
+Thanishka Thas
